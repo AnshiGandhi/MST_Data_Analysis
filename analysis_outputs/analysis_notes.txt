@@ -1,0 +1,6 @@
+Participant counts retained after session resolution:
+- both: 49
+- item_only: 56
+- task_only: 53
+
+Boundary coding rule: within each 7-item event, position 1 = post, 4 = mid, 7 = pre.

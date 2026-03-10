@@ -1,0 +1,3 @@
+condition,participant_id,reason,task_files,test_files
+both,00021,missing task file,0,1
+both,00023,missing task file,0,1
